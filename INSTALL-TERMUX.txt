@@ -1,0 +1,9 @@
+NEXORA AI — TERMUX
+
+1. Extract folder to ~/nexora-ai-template
+2. cd ~/nexora-ai-template
+3. npm install --ignore-scripts
+4. npm run dev -- --host 0.0.0.0
+5. Open http://localhost:5173
+
+Production check: npm run build
